@@ -410,3 +410,47 @@
 {"item": "{'tipo': '4', 'Lei': 'Lei Ordinária', 'Numero': '331', 'Ano': '1951', 'Data': '05/01/1951', 'Ementa': 'Cria quatro (4) cargos de Auxiliar da Fiscalização padrão O\" (2/3)', 'cod': 'no Quadro Único do Estado e dá outras providências.\"', 'Autor': '7494', 'Situação': ''}", "erro": "falhou após 4 tentativas: https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=no Quadro Único do Estado e dá outras providências.\": URL can't contain control characters. '/legislacao/norma.aspx?id=no Quadro Único do Estado e dá outras providências.\"' (found at least ' ')", "status": "erro"}
 {"item": "{'tipo': '4', 'Lei': 'Lei Ordinária', 'Numero': '184', 'Ano': '1949', 'Data': '14/11/1949', 'Ementa': 'Reconhece de utilidade pública a Sociedade de Assistência à Maternidade, à Infância e à Adolescência Monsenhor Daltro\"', 'cod': 'da Cidade de Lagarto.\"', 'Autor': '7142', 'Situação': ''}", "erro": "falhou após 4 tentativas: https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=da Cidade de Lagarto.\": URL can't contain control characters. '/legislacao/norma.aspx?id=da Cidade de Lagarto.\"' (found at least ' ')", "status": "erro"}
 {"item": "{'tipo': '4', 'Lei': 'Lei Ordinária', 'Numero': '3', 'Ano': '1949', 'Data': '11/07/1949', 'Ementa': 'Concedo um auxílio de Cr$ 50.000,00 ao Círculo Operário de Aracaju, para construção do Edifício de assistência Social Carmela Dutra\"', 'cod': 'Cr$ 20.000', 'Autor': '00 ao Oratório Festivo \"Nossa Sen", "erro": "falhou após 4 tentativas: https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=Cr$ 20.000: URL can't contain control characters. '/legislacao/norma.aspx?id=Cr$ 20.000' (found at least ' ')", "status": "erro"}
+{"cod": "4196", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4196", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4209", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4209", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4639", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4639", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4641", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4641", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4642", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4642", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4651", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4651", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4673", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4673", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4696", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4696", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4698", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4698", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4744", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4744", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4874", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4874", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4894", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4894", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4907", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4907", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4952", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4952", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "4996", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=4996", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5027", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5027", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5034", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5034", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5082", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5082", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5099", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5099", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5100", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5100", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5102", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5102", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5103", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5103", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5131", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5131", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5146", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5146", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5164", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5164", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5167", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5167", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5169", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5169", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5172", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5172", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5173", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5173", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5193", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5193", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5202", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5202", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5203", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5203", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5255", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5255", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5265", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5265", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5290", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5290&tipo=4&ano=2010", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5303", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5303", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5316", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5316", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5323", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5323", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5341", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5341&tipo=4&ano=2016", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5345", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5345", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5348", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5348", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5358", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5358", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5359", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5359", "motivo": "ementa cortada pela fonte", "status": "ok"}
+{"cod": "5363", "url": "https://aleselegis.al.se.leg.br/legislacao/norma.aspx?id=5363", "motivo": "ementa cortada pela fonte", "status": "ok"}
